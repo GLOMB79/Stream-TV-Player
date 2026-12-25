@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<tproject xmlns="http://www.tizen.org/tproject">
+    <platforms>
+        <platform>
+            <name>tv-samsung-3.0</name>
+        </platform>
+    </platforms>
+    <package>
+        <blacklist>
+            <name value="dev"/>
+            <name value="README.md"/>
+            <name value=".project"/>
+            <name value=".tproject"/>
+            <name value=".settings"/>
+            <name value="sfondo.jpeg"/>
+            <regex value=".*\.(wgt|zip|log|tmp)$"/>
+        </blacklist>
+    </package>
+</tproject>

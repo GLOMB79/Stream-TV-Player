@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets" xmlns:tizen="http://tizen.org/ns/widgets" id="http://streamtv.app/widget" version="1.0.1" viewmodes="maximized">
+    <!-- Accesso a Internet: API Xtream Codes, playlist M3U, cataloghi, EPG, locandine e flussi AVPlay -->
+    <access origin="*" subdomains="true"/>
+
+    <!-- package: 10 caratteri alfanumerici; id applicazione: package.nome (regole schema Tizen) -->
+    <tizen:application id="StrmTV0001.StreamTV" package="StrmTV0001" required_version="2.3"/>
+    <content src="index.html"/>
+
+    <feature name="http://tizen.org/feature/screen.size.all"/>
+    <feature name="http://tizen.org/feature/screen.size.normal.1080.1920"/>
+    <feature name="http://tizen.org/feature/screen.size.normal.720.1280"/>
+    <feature name="http://tizen.org/feature/network.internet"/>
+
+    <icon src="icon.png"/>
+    <name>Stream TV Player</name>
+    <description>Lettore IPTV per Samsung Tizen TV: Xtream Codes, M3U, Live, Film, Serie TV ed EPG.</description>
+    <author href="mailto:info@streamtv.local" email="info@streamtv.local">Stream TV</author>
+
+    <!-- Profilo TV Samsung (Samsung Tizen TV). Il .tproject dichiara tv-samsung-3.0, il minimo
+         installabile su questa Tizen Studio; required_version resta 2.3 per i TV dal 2015 in poi. -->
+    <tizen:profile name="tv-samsung"/>
+    <tizen:metadata key="http://samsung.com/tv/metadata/use.network" value="true"/>
+    <tizen:metadata key="http://samsung.com/tv/metadata/devel.api.version" value="2.3"/>
+
+    <!-- Solo telecomando: nessun supporto touch/puntatore (pointing-device-support
+         ha già default disable in tutte le piattaforme TV; omesso perché lo schema
+         TV generico 4.0+ non accetta più l'attributo, quello tv-samsung sì) -->
+    <tizen:setting screen-orientation="landscape"
+                   context-menu="disable"
+                   background-support="disable"
+                   encryption="disable"
+                   install-location="auto"
+                   hwkey-event="enable"/>
+
+    <!-- Privilegi Tizen / Samsung TV: solo quelli usati dall'app.
+         internet: XHR Xtream/M3U/EPG/immagini (richiesto da Tizen 3.0 in poi)
+         tv.inputdevice: tizen.tvinputdevice.registerKey (tasti Rosso/Verde/Giallo/Blu/Info/Guide/Canale)
+         avplay: webapis.avplay (riproduzione video su TV Samsung) -->
+    <tizen:privilege name="http://tizen.org/privilege/internet"/>
+    <tizen:privilege name="http://tizen.org/privilege/tv.inputdevice"/>
+    <tizen:privilege name="http://developer.samsung.com/privilege/avplay"/>
+</widget>

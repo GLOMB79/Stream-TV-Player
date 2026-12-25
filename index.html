@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Stream TV</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/views.css">
+    <link rel="stylesheet" href="css/app.css">
+    <link rel="stylesheet" href="css/settings.css">
+    <link rel="stylesheet" href="css/neon.css">
+    <link rel="stylesheet" href="css/restyle.css">
+</head>
+<body>
+    <!-- Superficie AVPlay: deve stare in body, fuori dalla pagina -->
+    <object id="av-player" type="application/avplayer" class="avplayer-surface"></object>
+    <div id="app">
+        <div id="view-setup" class="screen hidden"></div>
+        <div id="view-main" class="screen hidden">
+            <header id="topbar"></header>
+            <div id="content"></div>
+        </div>
+    </div>
+
+    <!-- Livello player: sopra il piano video AVPlay (o il <video> di fallback) -->
+    <div id="layer-player" class="layer hidden">
+        <video id="html5-video" class="html5-video hidden" playsinline webkit-playsinline></video>
+        <div id="player-ui"></div>
+        <div id="pl-overlay" class="pl-overlay hidden"></div>
+    </div>
+
+    <!-- Livello modali (la tastiera e' quella di sistema Samsung Tizen) -->
+    <div id="layer-modal" class="layer hidden"></div>
+    <div id="layer-splash" class="layer splash hidden"></div>
+    <div id="layer-loading" class="layer loading hidden"></div>
+    <div id="layer-toast" class="toast hidden"></div>
+
+    <!-- Libreria Web API di Tizen (su Tizen TV risolve il percorso virtuale $WEBAPIS e fornisce webapis.avplay) -->
+    <script src="$WEBAPIS/webapis/webapis.js"></script>
+    <script src="js/compat.js"></script>
+    <script src="js/core.js"></script>
+    <script src="js/icons.js"></script>
+    <script src="js/store.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/player-engine.js"></script>
+    <script src="js/player.js"></script>
+    <script src="js/player-osd.js"></script>
+    <script src="js/player-overlays.js"></script>
+    <script src="js/views/setup.js"></script>
+    <script src="js/views/home.js"></script>
+    <script src="js/views/catalog.js"></script>
+    <script src="js/views/catalog-grid.js"></script>
+    <script src="js/views/details-movie.js"></script>
+    <script src="js/views/details-series.js"></script>
+    <script src="js/views/search.js"></script>
+    <script src="js/views/profile.js"></script>
+    <script src="js/views/settings.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
