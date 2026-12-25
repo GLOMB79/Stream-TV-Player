@@ -1,0 +1,145 @@
+/* Stream TV - settings.css : vista Impostazioni (Versione 1.0.1, Parental Control, Info) */
+
+.settings-wrap { height: 100%; padding: 21.6px 49.92px 32.4px; padding: 2vh 2.6vw 3vh; }
+.settings-head { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; -webkit-justify-content: space-between; justify-content: space-between; margin-bottom: 14.04px; margin-bottom: 1.3vh; }
+.settings-head-main { min-width: 0; }
+.settings-eyebrow {
+    display: -webkit-flex;
+    display: flex; -webkit-align-items: center; align-items: center; font-size: 16.2px; font-size: 1.5vh; font-weight: 800; color: #3ddcff;
+    letter-spacing: .1em; text-transform: uppercase; text-shadow: 0 0 15.12px rgba(0,200,255,.55); text-shadow: 0 0 1.4vh rgba(0,200,255,.55);
+}
+.settings-eyebrow .ico { font-size: 20.52px; font-size: 1.9vh; margin-right: 9.6px; margin-right: .5vw; }
+.settings-title {
+    font-size: 35.64px;
+    font-size: 3.3vh; font-weight: 800; color: #fff; line-height: 1.1; margin-top: 2.16px; margin-top: .2vh;
+    letter-spacing: -.01em; text-shadow: 0 0 28.08px rgba(0,200,255,.55); text-shadow: 0 0 2.6vh rgba(0,200,255,.55);
+}
+.settings-sub { font-size: 17.82px; font-size: 1.65vh; color: #7db4e6; margin-top: 3.24px; margin-top: .3vh; line-height: 1.35; }
+.settings-head-ico {
+    -webkit-flex: 0 0 auto;
+    flex: 0 0 auto; width: 69.12px; width: 6.4vh; height: 69.12px; height: 6.4vh; border-radius: 19.44px; border-radius: 1.8vh;
+    display: -webkit-flex;
+    display: flex; -webkit-align-items: center; align-items: center; -webkit-justify-content: center; justify-content: center; font-size: 33.48px; font-size: 3.1vh; color: #eafaff;
+    background: linear-gradient(145deg, #00c8ff 0%, #0088ff 55%, #0047d6 100%);
+    border: 1px solid rgba(180,242,255,.6);
+    box-shadow: 0 0 30.24px rgba(0,200,255,.6), 0 10.8px 25.92px rgba(0,40,140,.5), inset 0 1px 0 rgba(255,255,255,.45);
+    box-shadow: 0 0 2.8vh rgba(0,200,255,.6), 0 1vh 2.4vh rgba(0,40,140,.5), inset 0 1px 0 rgba(255,255,255,.45);
+}
+
+.settings-grid { display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; -webkit-align-items: stretch; align-items: stretch; margin: 0 -13.44px; margin: 0 -.7vw; }
+.set-cell { padding: 0 13.44px 14.04px; padding: 0 .7vw 1.3vh; }
+.set-cell-version { -webkit-flex: 0 0 34%; flex: 0 0 34%; width: 34%; }
+.set-cell-parental { -webkit-flex: 0 0 66%; flex: 0 0 66%; width: 66%; }
+.set-cell-info { -webkit-flex: 0 0 100%; flex: 0 0 100%; width: 100%; }
+
+.set-card {
+    position: relative; height: 100%; overflow: hidden; padding: 16.2px 26.88px 17.28px; padding: 1.5vh 1.4vw 1.6vh;
+    border-radius: 19.44px;
+    border-radius: 1.8vh; border: 1px solid rgba(0,200,255,.26);
+    background: linear-gradient(160deg, rgba(9,26,54,.92) 0%, rgba(4,12,28,.95) 100%);
+    box-shadow: 0 15.12px 38.88px rgba(0,0,0,.5), 0 0 32.4px rgba(0,140,255,.12), inset 0 1px 0 rgba(140,232,255,.16);
+    box-shadow: 0 1.4vh 3.6vh rgba(0,0,0,.5), 0 0 3vh rgba(0,140,255,.12), inset 0 1px 0 rgba(140,232,255,.16);
+}
+.set-card:before {
+    content: ''; position: absolute; left: 0; right: 0; top: 0; height: 3.02px; height: .28vh;
+    background: linear-gradient(90deg, rgba(0,200,255,0) 0%, #00c8ff 28%, #9ceaff 50%, #00c8ff 72%, rgba(0,200,255,0) 100%);
+    opacity: .9;
+}
+.set-card:after {
+    content: ''; position: absolute; right: -75.6px; right: -7vh; top: -86.4px; top: -8vh; width: 259.2px; width: 24vh; height: 259.2px; height: 24vh; border-radius: 50%;
+    background: radial-gradient(circle, rgba(0,160,255,.2) 0%, rgba(0,160,255,0) 68%); pointer-events: none;
+}
+.set-cell-info .set-card { background: linear-gradient(120deg, rgba(8,24,52,.94) 0%, rgba(4,14,34,.95) 55%, rgba(6,22,50,.94) 100%); }
+
+.set-card-head {
+    position: relative; z-index: 1; display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center;
+    padding-bottom: 9.18px;
+    padding-bottom: .85vh; margin-bottom: 10.26px; margin-bottom: .95vh; border-bottom: 1px solid rgba(0,200,255,.18);
+}
+.set-card-ico {
+    -webkit-flex: 0 0 auto;
+    flex: 0 0 auto; width: 42.12px; width: 3.9vh; height: 42.12px; height: 3.9vh; border-radius: 11.88px; border-radius: 1.1vh; margin-right: 15.36px; margin-right: .8vw;
+    display: -webkit-flex;
+    display: flex; -webkit-align-items: center; align-items: center; -webkit-justify-content: center; justify-content: center; font-size: 22.68px; font-size: 2.1vh; color: #4fe0ff;
+    background: rgba(0,180,255,.14); border: 1px solid rgba(0,200,255,.4);
+    box-shadow: inset 0 0 12.96px rgba(0,200,255,.25), 0 0 15.12px rgba(0,200,255,.25);
+    box-shadow: inset 0 0 1.2vh rgba(0,200,255,.25), 0 0 1.4vh rgba(0,200,255,.25);
+}
+.set-card-title { font-size: 23.22px; font-size: 2.15vh; font-weight: 800; color: #fff; letter-spacing: .01em; }
+.set-pill {
+    margin-left: auto; -webkit-flex: 0 0 auto; flex: 0 0 auto; padding: 2.38px 9.72px; padding: .22vh .9vh; border-radius: 10.8px; border-radius: 1vh;
+    font-size: 14.04px;
+    font-size: 1.3vh; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap;
+}
+.set-pill-on { color: #6ff5c8; background: rgba(0,220,180,.14); border: 1px solid rgba(0,220,180,.45); }
+.set-pill-off { color: #7db4e6; background: rgba(255,255,255,.05); border: 1px solid rgba(0,200,255,.22); }
+.set-pill-soft { color: #9ceaff; background: rgba(0,200,255,.12); border: 1px solid rgba(0,200,255,.34); }
+
+/* ---- Card Versione ---- */
+.set-ver-hero {
+    position: relative; z-index: 1; display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; -webkit-justify-content: space-between; justify-content: space-between;
+    padding: 10.8px 21.12px;
+    padding: 1vh 1.1vw; margin-bottom: 8.64px; margin-bottom: .8vh; border-radius: 14.04px; border-radius: 1.3vh;
+    background: radial-gradient(circle at 82% 25%, rgba(0,200,255,.3) 0%, rgba(4,16,38,.25) 62%),
+                linear-gradient(180deg, rgba(6,22,48,.9), rgba(4,14,32,.9));
+    border: 1px solid rgba(0,200,255,.3);
+}
+.set-ver-name { font-size: 27px; font-size: 2.5vh; font-weight: 800; color: #fff; letter-spacing: .01em; line-height: 1; }
+.set-ver-name b { color: #33e0ff; text-shadow: 0 0 17.28px rgba(0,200,255,.8); text-shadow: 0 0 1.6vh rgba(0,200,255,.8); }
+.set-ver-num {
+    font-size: 47.52px;
+    font-size: 4.4vh; font-weight: 800; color: #9ceaff; line-height: 1; letter-spacing: .01em;
+    text-shadow: 0 0 15.12px rgba(0,200,255,.75), 0 0 34.56px rgba(0,140,255,.55);
+    text-shadow: 0 0 1.4vh rgba(0,200,255,.75), 0 0 3.2vh rgba(0,140,255,.55); font-variant-numeric: tabular-nums;
+}
+.set-ver-rows { position: relative; z-index: 1; }
+.set-row {
+    display: -webkit-flex;
+    display: flex; -webkit-align-items: baseline; align-items: baseline; -webkit-justify-content: space-between; justify-content: space-between; padding: 5.62px 0; padding: .52vh 0;
+    border-bottom: 1px solid rgba(0,200,255,.1); font-size: 17.06px; font-size: 1.58vh; line-height: 1.35;
+}
+.set-row:last-child { border-bottom: 0; }
+.set-lbl { -webkit-flex: 0 0 auto; flex: 0 0 auto; margin-right: 19.2px; margin-right: 1vw; color: #6fa6d8; }
+.set-val { -webkit-flex: 1 1 auto; flex: 1 1 auto; min-width: 0; text-align: right; color: #e4f4ff; font-weight: 600; }
+
+/* ---- Card Parental Control ---- */
+.set-desc { position: relative; z-index: 1; font-size: 17.06px; font-size: 1.58vh; color: #9ac8ef; line-height: 1.45; margin-bottom: 8.64px; margin-bottom: .8vh; }
+.set-par-rows { position: relative; z-index: 1; margin-bottom: 8.64px; margin-bottom: .8vh; }
+.set-badge { display: -webkit-inline-flex; display: inline-flex; -webkit-align-items: center; align-items: center; font-weight: 700; }
+.set-badge .ico { font-size: 18.9px; font-size: 1.75vh; margin-right: 4.86px; margin-right: .45vh; }
+.set-badge.on { color: #6ff5c8; }
+.set-badge.off { color: #7db4e6; }
+.set-par-actions { position: relative; z-index: 1; display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; -webkit-flex-wrap: wrap; flex-wrap: wrap; margin: 0 -6.72px 5.4px; margin: 0 -.35vw .5vh; }
+.set-par-actions .btn { margin: 3.24px 6.72px; margin: .3vh .35vw; }
+.set-note {
+    position: relative; z-index: 1; display: -webkit-flex; display: flex; -webkit-align-items: flex-start; align-items: flex-start; margin-top: 4.32px; margin-top: .4vh;
+    padding: 7.02px 10.8px;
+    padding: .65vh 1vh; border-radius: 10.8px; border-radius: 1vh; background: rgba(0,140,255,.09);
+    border: 1px solid rgba(0,200,255,.18); color: #7db4e6; font-size: 15.34px; font-size: 1.42vh; line-height: 1.4;
+}
+.set-note .ico { -webkit-flex: 0 0 auto; flex: 0 0 auto; font-size: 19.44px; font-size: 1.8vh; margin-right: 7.56px; margin-right: .7vh; margin-top: 1.3px; margin-top: .12vh; color: #3ddcff; }
+.set-note span { display: inline-block; }
+
+/* ---- Card Info ---- */
+.set-info-body { position: relative; z-index: 1; }
+.set-info-lead {
+    display: -webkit-flex;
+    display: flex; -webkit-align-items: center; align-items: center; font-size: 21.06px; font-size: 1.95vh; font-weight: 800; color: #eaf6ff;
+    margin-bottom: 5.94px;
+    margin-bottom: .55vh; padding-left: 10.8px; padding-left: 1vh; border-left: 4.1px solid #00c8ff; border-left: .38vh solid #00c8ff; line-height: 1.25;
+    text-shadow: 0 0 17.28px rgba(0,200,255,.45);
+    text-shadow: 0 0 1.6vh rgba(0,200,255,.45);
+}
+.set-info-body p { font-size: 16.85px; font-size: 1.56vh; color: #a6d2f4; line-height: 1.5; margin-bottom: 5.4px; margin-bottom: .5vh; }
+.set-info-body p.set-info-lead { font-size: 21.06px; font-size: 1.95vh; color: #eaf6ff; margin-bottom: 5.94px; margin-bottom: .55vh; }
+.set-info-body p.set-info-fine {
+    font-size: 15.34px;
+    font-size: 1.42vh; color: #6fa6d8; margin: 7.56px 0 0; margin: .7vh 0 0; padding-top: 7.02px; padding-top: .65vh;
+    border-top: 1px solid rgba(0,200,255,.14);
+}
+
+@media (max-height: 620px) {
+    .settings-wrap { padding-top: 15.12px; padding-top: 1.4vh; }
+    .settings-head-ico { width: 58.32px; width: 5.4vh; height: 58.32px; height: 5.4vh; font-size: 28.08px; font-size: 2.6vh; }
+    .settings-title { font-size: 31.32px; font-size: 2.9vh; }
+}
